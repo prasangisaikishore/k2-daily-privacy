@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K2 Daily privacy policy</title>
+<style>:root{--bg:#fbfaf7;--fg:#1b1916;--muted:#5d5850;--line:#e4e0d8;--accent:#3d6b5a}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1916;--fg:#ece8e1;--muted:#a9a399;--line:#38342e;--accent:#8fbfa9}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 4px}h2{font-size:1.2rem;margin-top:2em}
+em{color:var(--muted)}a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;display:block;overflow-x:auto}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top}</style></head><body><main>
+<h1>K2 Daily — Privacy Policy</h1>
+<p><em>Last updated: 26 November 2026.</em></p>
+<h2>Summary</h2>
+<p>K2 Daily is an offline-first app. <strong>Your tasks, habits, notes, photos, voice recordings, trackers and journal are stored only on your device.</strong> We have no servers or accounts, we show no ads, and we use no analytics or tracking SDKs.</p>
+<h2>Data stored on your device</h2>
+<ul>
+<li>Tasks, goals, habits and habit check-ins, routines, water/mood/energy logs, journal entries and notes.</li>
+<li>Photos and voice recordings you attach to notes or tasks, kept in the app's private storage.</li>
+<li>Foods you log (name, amount and nutrients), your daily step count and walking minutes.</li>
+<li>Your workouts and a log of the ones you finish (date, length and sets).</li>
+<li>Your weekly meal plan.</li>
+<li>An optional health profile (sex, birth year, height, weight, activity level and goal), used only to calculate calorie and protein targets on the device.</li>
+<li>App preferences (theme, reminder times, the city you choose for weather, holiday country).</li>
+<li>Places you save for place reminders (name, address and map coordinates) and their checklists.</li>
+<li>If you turn on the journal lock, a salted hash of your PIN. The PIN itself is never stored.</li>
+<li>A diagnostics log of app errors (technical stack traces only, never your task or journal text).</li>
+</ul>
+<p>Uninstalling the app deletes all of this data.</p>
+<h2>Optional online features</h2>
+<p>The app can use free public services for a few optional features. Quotes, holidays, weather, sunrise/sunset, UV/air quality and "On this day" can be switched off in <strong>Settings → Online extras</strong>. Place search and map images are only requested while you're picking a place on the map. Requests are anonymous and carry no account or personal identifiers.</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Provider</th>
+<th>What is sent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daily quote</td>
+<td>Public quote APIs (e.g. ZenQuotes)</td>
+<td>Only a request for today's quote</td>
+</tr>
+<tr>
+<td>Public holidays</td>
+<td>Nager.Date (<code>date.nager.at</code>)</td>
+<td>The country code and year you selected</td>
+</tr>
+<tr>
+<td>Weather</td>
+<td>Open-Meteo (<code>open-meteo.com</code>)</td>
+<td>The approximate latitude/longitude of your weather city</td>
+</tr>
+<tr>
+<td>"Use current location" for weather (only when you tap it)</td>
+<td>Photon by Komoot</td>
+<td>Your position rounded to about 1 km, once, to look up the city name. The rounded point is saved as your weather city</td>
+</tr>
+<tr>
+<td>City search</td>
+<td>Open-Meteo Geocoding</td>
+<td>The city name you type into the search box</td>
+</tr>
+<tr>
+<td>Place search (place reminders)</td>
+<td>Photon by Komoot (<code>photon.komoot.io</code>, OpenStreetMap data)</td>
+<td>The text you type in the place search box, and a rough location (about 10 km precision) to rank nearby results first</td>
+</tr>
+<tr>
+<td>Address of a pin you drop</td>
+<td>Photon by Komoot</td>
+<td>The coordinates of the pin <strong>you</strong> placed on the map</td>
+</tr>
+<tr>
+<td>Map tiles</td>
+<td>OpenStreetMap (<code>tile.openstreetmap.org</code>)</td>
+<td>Requests for the map images of the area you're viewing</td>
+</tr>
+<tr>
+<td>Sunrise &amp; sunset</td>
+<td>Sunrise-Sunset.org</td>
+<td>The approximate latitude/longitude of your weather city (if offline, it's calculated on your phone instead)</td>
+</tr>
+<tr>
+<td>UV index &amp; air quality</td>
+<td>Open-Meteo Air Quality</td>
+<td>The approximate latitude/longitude of your weather city</td>
+</tr>
+<tr>
+<td>On this day in history</td>
+<td>Wikimedia (<code>api.wikimedia.org</code>)</td>
+<td>Only today's month and day</td>
+</tr>
+<tr>
+<td>Food search and barcode lookup</td>
+<td>Open Food Facts (<code>world.openfoodfacts.org</code>, open data)</td>
+<td>The food name you type, or the barcode number you scanned</td>
+</tr>
+<tr>
+<td>Exercise search and pictures</td>
+<td>wger (<code>wger.de</code>, open source; data and images under CC-BY-SA)</td>
+<td>The exercise name you type, and requests for exercise pictures</td>
+</tr>
+<tr>
+<td>Voice typing (only when you tap the mic)</td>
+<td>Your phone's speech recognition service (usually Google)</td>
+<td>The audio you speak while voice typing is on. If the phone has the offline language pack, recognition happens on the device</td>
+</tr>
+<tr>
+<td>Book search &amp; covers</td>
+<td>Open Library (<code>openlibrary.org</code>, <code>covers.openlibrary.org</code>)</td>
+<td>The book title or author you type, and requests for cover images</td>
+</tr>
+</tbody>
+</table>
+<p>Like any web request, these providers can see your IP address. Their own privacy policies apply. Responses are cached on your device.</p>
+<h2>Backups and sharing</h2>
+<p>Backups are only created when you ask for one. They include your photos and voice recordings, and they go wherever you choose (Files, Drive, email and so on). You can protect a backup with a password, which encrypts it with AES-256-GCM. Unencrypted backups contain your journal in plain text. The diagnostics log is only shared if you tap <strong>Share diagnostics log</strong>.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Notifications</strong> — reminders you set up. These are scheduled on your device.</li>
+<li><strong>Alarms &amp; reminders</strong> (Android, optional) — exact reminder times.</li>
+<li><strong>Face ID / biometrics</strong> (optional) — unlocking private journal entries. Biometric data never leaves the operating system.</li>
+<li><strong>Location (while using the app, optional)</strong> — two uses only. <em>Place reminders:</em> the app reads your position when you open it and compares it, <strong>on your device</strong>, with the places you saved; that position is never uploaded or stored. <em>Weather:</em> only if you tap "Use current location", your position is read once, rounded to about 1 km, sent to Photon to find the city name, and saved as your weather city. Location is never tracked in the background.</li>
+<li><strong>Microphone (optional)</strong> — recording voice notes and voice typing, only while you're doing it. Recordings stay on your device.</li>
+<li><strong>Camera and photos</strong> — the app uses the system camera and photo picker, so it never gets access to your whole gallery; only the photos you pick are copied in.</li>
+<li><strong>Health Connect (optional, read-only)</strong> — reads today's steps and walking sessions to show them in the app. The app never writes to Health Connect, never shares this data, and uses it only on the device.</li>
+<li><strong>Camera for barcodes</strong> — only while the scanner is open, to read a food barcode. No pictures are saved.</li>
+<li><strong>Home-screen widgets and status-bar Live Updates</strong> — show your own data from the device. Nothing is sent anywhere.</li>
+<li><strong>Internet</strong> — only for the optional features above.</li>
+</ul>
+<h2>Children</h2>
+<p>The app does not knowingly collect any personal data from anyone, including children.</p>
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:saikishor434@gmail.com">saikishor434@gmail.com</a></p>
+</main></body></html>
